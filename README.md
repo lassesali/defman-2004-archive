@@ -35,5 +35,13 @@ DefMan was designed to track the full lifecycle of software bugs, from reporting
 
 If you wish to run it locally for nostalgic or educational purposes, you will need to configure a legacy environment (e.g., an old version of XAMPP running PHP 5.4 or older, with `short_open_tag = On` enabled in your `php.ini`). Alternatively, you can use **Docker** with the image `plutonianbe/php54-apache:latest` to easily spin up a compatible environment.
 
+## Application screenshots ##
+
+<img width="622" height="220" alt="image" src="https://github.com/user-attachments/assets/8894b50e-0d86-4a44-9fac-682569dec756" />
+
+<img width="1824" height="2314" alt="image" src="https://github.com/user-attachments/assets/66aa6096-1d14-4a72-a5b9-0761b32b8163" />
+
+<img width="1920" height="2222" alt="image" src="https://github.com/user-attachments/assets/420d75ab-d0b3-41a4-8de9-a9091a9932f4" />
+
 ## 📄 License
 This project is open-sourced for archival and educational purposes.
