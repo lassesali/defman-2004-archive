@@ -1,0 +1,183 @@
+#!/usr/local/bin/php
+<?
+// OPR.CSS: Tyylitiedosto, php-tagit katiskan vuoksi.
+?>
+body {
+ background-color: #C7C7C7;
+ color: #000000;
+ font-family: Verdana,Arial;
+ font-size: 9pt;
+}
+
+td {
+ font-size: 9pt;
+}
+
+.bg1 {
+ background-color: #6B6B6B;
+ color: #FFFFFF;
+ font-family: Verdana,Arial;
+ font-size: 9pt;
+}
+
+.title {
+ background-color: #6B6B6B;
+ color: #FFFFFF;
+ font-family: Verdana,Arial;
+ font-size: 12pt;
+}
+
+
+.bg2 {
+ background-color: #949494;
+ color: #0A0A0A;
+ font-family: Verdana,Arial;
+ font-size: 9pt;
+}
+
+.bgwhite {
+ background-color: #ffffff;
+ color: #0A0A0A;
+ font-family: Verdana,Arial;
+ font-size: 9pt;
+}
+
+
+A:link {
+ color: #E0CD60;
+ text-decoration: none;
+ font-family: Verdana, Arial;
+ font-size: 9pt;
+}
+A:active {
+ color: #FFFFFF;
+ text-decoration: none;
+ font-family: Verdana, Arial;
+ font-size: 9pt;
+}
+A:visited {
+ color: #E0CD60;
+ text-decoration: none;
+ font-family: Verdana, Arial;
+ font-size: 9pt;
+}
+A:hover {
+ color: #FFFFFF;
+ text-decoration: none;
+ font-family: Verdana, Arial;
+ font-size: 9pt;
+}
+
+A.faulttypes:link {
+ color: #000040;
+ font-family: Verdana, Arial;
+ font-size: 8pt;
+ text-decoration: underline;
+}
+A.faulttypes:active {
+ color: #000040;
+ font-family: Verdana, Arial;
+ font-size: 8pt;
+ text-decoration: underline;
+}
+A.faulttypes:visited {
+ color: #000040;
+ font-family: Verdana, Arial;
+ font-size: 8pt;
+ text-decoration: underline;
+}
+A.faulttypes:hover {
+ color: #000040;
+ font-family: Verdana, Arial;
+ font-size: 8pt;
+ text-decoration: underline;
+}
+
+
+.faulttypes {
+ color: #000000;
+ font-family: Verdana, Arial;
+ font-size: 8pt;
+}
+
+.red {
+ color: #A00000;
+ text-decoration: none;
+ font-family: Verdana, Arial;
+ font-size: 9pt;
+}
+
+.loggedin {
+ color: #93DB70; 
+ text-decoration: none;
+ font-family: Verdana, Arial;
+ font-size: 9pt;
+}
+
+.loggedout {
+ color: #8C1717; 
+ text-decoration: none;
+ font-family: Verdana, arial;
+ font-size: 9pt;
+}
+
+.note {
+ color: #000000;
+ text-decoration: none;
+ font-family: Verdana, Arial;
+ font-size: 7pt;
+}
+.rednote {
+ color: #A00000;
+ text-decoration: none;
+ font-family: Verdana, Arial;
+ font-size: 7pt;
+}
+.message {
+ color: #E0CD60;
+ text-decoration: none;
+ font-family: Verdana, Arial;
+ font-size: 9pt;
+}
+.passivelink {
+ color: #000000;
+ text-decoration: none;
+ font-family: Verdana, Arial;
+ font-size: 9pt;
+}
+.list {
+ color: #000000;
+ text-decoration: none;
+ font-family: Verdana, Arial;
+ font-size: 8pt;
+}
+.textarea {
+ color: #000000;
+ text-decoration: none;
+ font-family: Verdana, Arial;
+ font-size: 9pt;
+}
+.font1 {
+ color: #FFC601;
+ text-decoration: underline;
+ font-weight: bold;
+ font-family: Verdana, Arial;
+ font-size: 9pt;
+}
+.font2 {
+ color: #FFC601;
+ text-decoration: none;
+ font-family: Verdana, Arial;
+ font-size: 9pt;
+}
+.font3 {
+ color: #E0CD60;
+ text-decoration: none;
+ font-family: Verdana, Arial;
+ font-size: 9pt;
+}
+
+.blackbar {
+ background-color: #000000;
+}
+
